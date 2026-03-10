@@ -1,0 +1,34 @@
+{
+  "created": "2026-03-09T09:08:06.017358",
+  "template_name": "Auto-generated Timeline",
+  "tracks": [
+    {
+      "name": "Video Track 1",
+      "clips": [
+        {
+          "type": "image",
+          "name": "img_001",
+          "duration": 2.88,
+          "start_time": 2.88
+        }
+      ]
+    },
+    {
+      "name": "Audio Track 1",
+      "clips": [
+        {
+          "type": "audio",
+          "name": "background_music",
+          "duration": 2.88,
+          "start_time": 0
+        }
+      ]
+    }
+  ],
+  "total_duration": 2.88,
+  "notes": {
+    "image_timing": "Each image shown for 2.88 seconds",
+    "transitions": "Add crossfade or cut transitions as desired",
+    "effects": "CapCut offers filters, text, stickers, and more"
+  }
+}

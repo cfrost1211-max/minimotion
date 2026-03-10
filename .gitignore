@@ -1,0 +1,12 @@
+﻿.env
+secrets.json
+*.mp4
+*.png
+*.mp3
+*.wav
+images/
+audio/
+output/
+assets/
+video/
+

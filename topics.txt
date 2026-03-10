@@ -1,0 +1,33 @@
+# MiniMotion Video Topics
+# One topic per line. Lines starting with # are comments.
+
+# Coffee & Food
+tiny coffee shop
+tiny bakery
+tiny pizza place
+tiny beach shack
+tiny sushi restaurant
+tiny taco stand
+
+# Retail & Services
+tiny bookstore
+tiny antique shop
+tiny flower shop
+tiny barber shop
+
+# Entertainment & Leisure
+tiny movie theater
+tiny arcade
+tiny park bench
+tiny train station
+
+# Home & Living
+tiny cottage
+tiny treehouse
+tiny campfire site
+tiny garden shed
+
+# Vehicles & Travel
+tiny boat dock
+tiny airport control tower
+tiny lighthouse

@@ -1,0 +1,24 @@
+{
+  "topic": "tiny coffee shop",
+  "timestamp": "2026-03-09T08:58:59.739909",
+  "stages": {
+    "script": {
+      "status": "ok",
+      "path": "C:\\Users\\LENOVO\\.openclaw\\workspace\\minimotion\\output\\tiny_coffee_shop_script.txt"
+    },
+    "images": {
+      "status": "ok",
+      "count": 4
+    },
+    "voice": {
+      "status": "ok",
+      "path": "C:\\Users\\LENOVO\\.openclaw\\workspace\\minimotion\\audio\\tiny_coffee_shop_voice.mp3"
+    },
+    "assembly": {
+      "status": "ok",
+      "path": "C:\\Users\\LENOVO\\.openclaw\\workspace\\minimotion\\video\\tiny_coffee_shop_video.mp4"
+    }
+  },
+  "elapsed_seconds": 3.31,
+  "status": "complete"
+}
